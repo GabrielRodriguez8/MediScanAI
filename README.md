@@ -1,7 +1,7 @@
 # MediScanAI
 Página Web con IA integrada con Google AI Studio. MediScanAI Escáner de recetas o medicamentos traduciendo el lenguaje médico a otro más sencillo de entender para todo el mundo
 
-# 🩺 MediScan AI
+# 🩺 MediScan AI   https://mediscan-ai-886394709996.us-west1.run.app  (WEB | COPIA Y PEGA EN TU NAVEGADOR)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Gemini AI](https://img.shields.io/badge/Google%20AI%20Studio-8E75B2?style=for-the-badge&logo=google&logoColor=white)
